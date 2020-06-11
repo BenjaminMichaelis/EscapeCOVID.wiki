@@ -1,5 +1,9 @@
 #Add updates: We can communicate here.
 
+**Teddie, 2020-06-11-1056**
+
+I think maybe we should just start with the viruses only colliding with the walls and player first and go from there? 
+
 **Jared, 2020-06-11-1052**
 
 Are viruses only allowed to collide with the walls and the player, or will we let them collide with eachother? If we do make them collide with eachother, how do we constantly update the collision checking as new viruses are added?
