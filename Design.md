@@ -1,2 +1,1 @@
-Here’s the design
-![](https://imgur.com/a/erlytqh)
+[Here’s the design](https://imgur.com/a/erlytqh)
