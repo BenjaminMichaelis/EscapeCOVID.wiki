@@ -1,5 +1,9 @@
 #Add updates: We can communicate here.
 
+**Jared, 2020-06-11-0102**
+
+--> we're going with a virus size of 5 (we can upscale the window and virus once we get it working)
+
 **Jared, 2020-06-11-1110**
 
 **@Karl** I think a timer is a good way to show the user their progress toward the next stage. I think we should definitely include that.
