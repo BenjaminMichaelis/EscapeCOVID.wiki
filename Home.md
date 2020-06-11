@@ -1,7 +1,7 @@
 Welcome to the EscapeCOVID wiki!
 
 
-                                               **GUIDELINES**
+                                    **GUIDELINES**
 
 Due Date: Wednesday June 17th, by midnight -only one team member needs to submit the file
 
@@ -17,7 +17,7 @@ Due Date: Wednesday June 17th, by midnight -only one team member needs to submit
 
 -Needs to uploaded as a single zip file (2 header files, 3 source files .cpp)
 
-**GRADING CRITERIA** 300 points in total
+               **GRADING CRITERIA** 300 points in total
 
 -25pts - appropriate design and stye
 
