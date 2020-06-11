@@ -1,4 +1,8 @@
 #Add updates: We can communicate here.
+**Jared, 2020-06-11-1110**
+**@Karl** I think a timer is a good way to show the user their progress toward the next stage. I think we should definitely include that.
+
+**@Karl and Teddie** I agree on this point as well. Getting a lower-complexity version of the game working initially is a better guarantee of success.
 
 **Karl, 2020-06-11-1057**
 
