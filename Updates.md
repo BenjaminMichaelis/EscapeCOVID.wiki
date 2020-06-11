@@ -1,5 +1,16 @@
 #Add updates: We can communicate here.
 
+**Karl, 2020-06-11-1057**
+
+On the core design of the game:
+
+Not sure if we talked about this in our previous zoom meeting, but would it be a good idea to have a timer for each stage, during which we control the movements in the map and avoid getting hit by the viruses?
+
+After each win we either increase the number of viruses on screen or the speed of the moving viruses or both.
+
+After having passed a certain number of stages, player can start unlocking weapons and vehicles.
+
+
 **Teddie, 2020-06-11-1056**
 
 I think maybe we should just start with the viruses only colliding with the walls and player first and go from there? 
