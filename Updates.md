@@ -10,6 +10,8 @@ After each win we either increase the number of viruses on screen or the speed o
 
 After having passed a certain number of stages, player can start unlocking weapons and vehicles.
 
+**@Jared**: I would let the viruses passing one another for now. We can expand on functionalities once we have got a working prototype. What do you think?
+
 
 **Teddie, 2020-06-11-1056**
 
