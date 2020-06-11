@@ -1,7 +1,7 @@
 Welcome to the EscapeCOVID wiki!
 
 
-                                    **GUIDELINES**
+                                    **GUIDLINES**
 
 Due Date: Wednesday June 17th, by midnight -only one team member needs to submit the file
 
