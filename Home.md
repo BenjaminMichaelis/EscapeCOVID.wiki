@@ -1,7 +1,10 @@
 Welcome to the EscapeCOVID wiki!
 
                              **DEVELOPMENT FLOWCHART**
-https://imgur.com/a/0HVgqO8
+
+Flowchart: https://imgur.com/a/0HVgqO8
+
+Hierarchy of program files: https://imgur.com/a/lpUqF0d
 
                                     **GUIDLINES**
 
